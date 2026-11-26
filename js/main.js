@@ -139,7 +139,7 @@ function initializeDialog_Cherry() {
     document.getElementById("barista").removeEventListener("click", pokeBarista_Cheby);
     document.getElementById("barista").addEventListener("click", pokeBarista_Cherry);
 
-    document.getElementById("barista").src = "img/assets/cherrylimeade.gif";
+    document.getElementById("barista").src = "img/assets/cherry.png";
     document.getElementById("baristaName").innerHTML = "Cherry Limeade";
 
     changeDialog("Would you like a latte?<br />Can I get your name for the order?");
